@@ -201,7 +201,7 @@ export function SiteFooter() {
 
         <div className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-border pt-6 font-mono text-[11px] text-muted-foreground">
           <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
-            <span>© 2026 emskills</span>
+            <span>© 2026 Roberto dos Reis</span>
             <span aria-hidden className="text-border">/</span>
             <span>
               developed by Roberto dos Reis{" "}
