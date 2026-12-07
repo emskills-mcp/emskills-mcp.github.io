@@ -85,7 +85,7 @@ export const template = {
     slug: 'cryo2d-classify',
     technique: 'Cryo-EM',
     kind: 'MCP server',
-    org: 'Northwestern NUANCE',
+    org: 'emskills-mcp',
     repo: 'emskills-mcp/em-skills',
     origin: 'manual submission',
     reviewUrl: 'https://emskills.org/admin/review',
